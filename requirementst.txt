@@ -1,0 +1,6 @@
+opencv-python
+deepface
+tensorflow
+numpy
+matplotlib
+ffmpeg-python
